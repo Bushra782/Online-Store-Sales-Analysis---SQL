@@ -1,0 +1,13 @@
+employee_id,employee_name,job_title,manager_id,salary,hire_date
+1,Priya Sharma,Sales Manager,,90000,2022-03-30
+2,Sanjay Sharma,Team Lead,1,65000,2021-11-30
+3,Arjun Gupta,Team Lead,1,62000,2022-09-20
+4,Neha Sharma,Sales Executive,2,31000,2023-09-24
+5,Harpreet Patil,Sales Executive,3,37000,2022-06-02
+6,Aditya Nair,Sales Executive,2,36000,2022-09-13
+7,Meera Singh,Sales Executive,3,38000,2022-06-09
+8,Joseph Iyer,Sales Executive,2,31000,2021-07-24
+9,Rahul Iyer,Sales Executive,3,33000,2022-12-11
+10,Rahul Verma,Sales Executive,2,44000,2021-10-11
+11,Farhan Iyer,Sales Executive,3,30000,2022-04-09
+12,Amit Fernandes,Sales Executive,2,32000,2022-06-05

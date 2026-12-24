@@ -1,0 +1,121 @@
+customer_id,first_name,last_name,email,city,state,signup_date
+1,Diya,Kulkarni,diya.kulkarni1@example.com,Nagpur,Maharashtra,2025-04-04
+2,Ishaan,Singh,ishaan.singh2@example.com,Chennai,Tamil Nadu,2025-07-16
+3,Neha,Khan,neha.khan3@example.com,Bengaluru,Karnataka,2024-05-20
+4,Joseph,Kulkarni,joseph.kulkarni4@example.com,Chennai,Tamil Nadu,2026-06-03
+5,Vivaan,Mehta,vivaan.mehta5@example.com,Kolkata,West Bengal,2024-10-12
+6,Aditya,Das,aditya.das6@example.com,Chennai,Tamil Nadu,2025-01-02
+7,Sanjay,Joshi,sanjay.joshi7@example.com,Chennai,Tamil Nadu,2024-08-24
+8,Arjun,Khan,arjun.khan8@example.com,Nagpur,Maharashtra,2024-03-25
+9,Meera,Nair,meera.nair9@example.com,Nagpur,Maharashtra,2024-06-03
+10,Zoya,Reddy,zoya.reddy10@example.com,Delhi,Delhi,2025-11-05
+11,Aditya,Patil,aditya.patil11@example.com,Delhi,Delhi,2024-01-13
+12,Amit,Singh,amit.singh12@example.com,Ahmedabad,Gujarat,2026-05-01
+13,Rahul,Kulkarni,rahul.kulkarni13@example.com,Nagpur,Maharashtra,2024-09-26
+14,Vivaan,Nair,vivaan.nair14@example.com,Bengaluru,Karnataka,2024-01-05
+15,Arjun,Verma,arjun.verma15@example.com,Nagpur,Maharashtra,2025-03-05
+16,Pooja,Fernandes,pooja.fernandes16@example.com,Kolkata,West Bengal,2025-01-13
+17,Pooja,Reddy,pooja.reddy17@example.com,Hyderabad,Telangana,2024-05-08
+18,Aditya,Singh,aditya.singh18@example.com,Kolkata,West Bengal,2025-09-24
+19,Sneha,Kulkarni,sneha.kulkarni19@example.com,Pune,Maharashtra,2025-04-12
+20,Arjun,Reddy,arjun.reddy20@example.com,Kolkata,West Bengal,2025-02-05
+21,Farhan,Verma,farhan.verma21@example.com,Chennai,Tamil Nadu,2025-02-12
+22,Pooja,Singh,pooja.singh22@example.com,Chennai,Tamil Nadu,2024-04-16
+23,Aditya,Verma,aditya.verma23@example.com,Ahmedabad,Gujarat,2025-10-11
+24,Farhan,Das,farhan.das24@example.com,Chennai,Tamil Nadu,2024-03-04
+25,Rohan,Singh,rohan.singh25@example.com,Delhi,Delhi,2024-03-09
+26,Sneha,Verma,sneha.verma26@example.com,Delhi,Delhi,2025-03-27
+27,Joseph,Sharma,joseph.sharma27@example.com,Nagpur,Maharashtra,2024-04-22
+28,Harpreet,Gupta,harpreet.gupta28@example.com,Hyderabad,Telangana,2025-09-07
+29,Lakshmi,Reddy,lakshmi.reddy29@example.com,Pune,Maharashtra,2024-04-14
+30,Aditya,Iyer,aditya.iyer30@example.com,Pune,Maharashtra,2025-08-03
+31,Zoya,Patil,zoya.patil31@example.com,Nagpur,Maharashtra,2025-07-03
+32,Zoya,Nair,zoya.nair32@example.com,Mumbai,Maharashtra,2025-01-07
+33,Neha,Singh,neha.singh33@example.com,Pune,Maharashtra,2024-03-13
+34,Vivaan,Kulkarni,vivaan.kulkarni34@example.com,Delhi,Delhi,2025-09-20
+35,Sneha,Patil,sneha.patil35@example.com,Chennai,Tamil Nadu,2024-06-01
+36,Vivaan,Das,vivaan.das36@example.com,Bengaluru,Karnataka,2024-12-21
+37,Farhan,Nair,farhan.nair37@example.com,Hyderabad,Telangana,2025-04-30
+38,Rohan,Fernandes,rohan.fernandes38@example.com,Mumbai,Maharashtra,2024-04-28
+39,Ananya,Joshi,ananya.joshi39@example.com,Ahmedabad,Gujarat,2025-04-22
+40,Lakshmi,Mehta,lakshmi.mehta40@example.com,Ahmedabad,Gujarat,2025-05-10
+41,Ishaan,Iyer,ishaan.iyer41@example.com,Bengaluru,Karnataka,2024-03-28
+42,Sanjay,Mehta,sanjay.mehta42@example.com,Nagpur,Maharashtra,2024-04-14
+43,Rohan,Reddy,rohan.reddy43@example.com,Hyderabad,Telangana,2026-01-28
+44,Farhan,Fernandes,farhan.fernandes44@example.com,Bengaluru,Karnataka,2025-05-05
+45,Diya,Iyer,diya.iyer45@example.com,Nagpur,Maharashtra,2025-06-12
+46,Farhan,Khan,farhan.khan46@example.com,Pune,Maharashtra,2024-07-29
+47,Kabir,Joshi,kabir.joshi47@example.com,Kolkata,West Bengal,2025-01-05
+48,Arjun,Mehta,arjun.mehta48@example.com,Nagpur,Maharashtra,2025-12-07
+49,Zoya,Iyer,zoya.iyer49@example.com,Kolkata,West Bengal,2024-01-28
+50,Zoya,Fernandes,zoya.fernandes50@example.com,Kolkata,West Bengal,2024-11-01
+51,Kabir,Fernandes,kabir.fernandes51@example.com,Mumbai,Maharashtra,2025-12-13
+52,Meera,Joshi,meera.joshi52@example.com,Bengaluru,Karnataka,2025-06-14
+53,Arjun,Singh,arjun.singh53@example.com,Hyderabad,Telangana,2024-06-20
+54,Farhan,Sharma,farhan.sharma54@example.com,Hyderabad,Telangana,2026-03-01
+55,Aditya,Reddy,aditya.reddy55@example.com,Delhi,Delhi,2025-06-29
+56,Farhan,Joshi,farhan.joshi56@example.com,Kolkata,West Bengal,2026-03-08
+57,Joseph,Nair,joseph.nair57@example.com,Kolkata,West Bengal,2024-12-03
+58,Rahul,Singh,rahul.singh58@example.com,Delhi,Delhi,2025-09-19
+59,Amit,Verma,amit.verma59@example.com,Delhi,Delhi,2026-04-05
+60,Sanjay,Khan,sanjay.khan60@example.com,Delhi,Delhi,2026-04-17
+61,Pooja,Joshi,pooja.joshi61@example.com,Chennai,Tamil Nadu,2026-01-27
+62,Diya,Khan,diya.khan62@example.com,Delhi,Delhi,2024-07-23
+63,Riya,Sharma,riya.sharma63@example.com,Kolkata,West Bengal,2025-05-19
+64,Kavya,Joshi,kavya.joshi64@example.com,Hyderabad,Telangana,2026-01-18
+65,Meera,Iyer,meera.iyer65@example.com,Pune,Maharashtra,2024-01-29
+66,Ananya,Gupta,ananya.gupta66@example.com,Bengaluru,Karnataka,2025-04-28
+67,Priya,Patil,priya.patil67@example.com,Bengaluru,Karnataka,2024-07-17
+68,Zoya,Das,zoya.das68@example.com,Hyderabad,Telangana,2025-04-02
+69,Sneha,Fernandes,sneha.fernandes69@example.com,Hyderabad,Telangana,2025-01-08
+70,Aditya,Gupta,aditya.gupta70@example.com,Mumbai,Maharashtra,2024-08-13
+71,Farhan,Reddy,farhan.reddy71@example.com,Mumbai,Maharashtra,2024-08-20
+72,Sanjay,Verma,sanjay.verma72@example.com,Ahmedabad,Gujarat,2024-07-20
+73,Amit,Patil,amit.patil73@example.com,Hyderabad,Telangana,2024-07-28
+74,Isha,Singh,isha.singh74@example.com,Ahmedabad,Gujarat,2025-10-01
+75,Kavya,Nair,kavya.nair75@example.com,Pune,Maharashtra,2025-05-05
+76,Ananya,Singh,ananya.singh76@example.com,Hyderabad,Telangana,2026-03-29
+77,Lakshmi,Joshi,lakshmi.joshi77@example.com,Mumbai,Maharashtra,2026-05-04
+78,Zoya,Gupta,zoya.gupta78@example.com,Mumbai,Maharashtra,2025-02-01
+79,Amit,Mehta,amit.mehta79@example.com,Delhi,Delhi,2025-05-04
+80,Harpreet,Verma,harpreet.verma80@example.com,Nagpur,Maharashtra,2025-03-20
+81,Kabir,Sharma,kabir.sharma81@example.com,Hyderabad,Telangana,2024-03-29
+82,Harpreet,Sharma,harpreet.sharma82@example.com,Chennai,Tamil Nadu,2025-04-19
+83,Lakshmi,Fernandes,lakshmi.fernandes83@example.com,Chennai,Tamil Nadu,2026-01-31
+84,Riya,Fernandes,riya.fernandes84@example.com,Mumbai,Maharashtra,2026-01-12
+85,Pooja,Nair,pooja.nair85@example.com,Nagpur,Maharashtra,2024-06-23
+86,Vivaan,Khan,vivaan.khan86@example.com,Nagpur,Maharashtra,2024-01-29
+87,Aditya,Kulkarni,aditya.kulkarni87@example.com,Nagpur,Maharashtra,2025-08-27
+88,Zoya,Sharma,zoya.sharma88@example.com,Ahmedabad,Gujarat,2026-04-05
+89,Isha,Khan,isha.khan89@example.com,Nagpur,Maharashtra,2025-09-18
+90,Isha,Kulkarni,isha.kulkarni90@example.com,Ahmedabad,Gujarat,2025-11-04
+91,Farhan,Kulkarni,farhan.kulkarni91@example.com,Hyderabad,Telangana,2024-06-08
+92,Kavya,Das,kavya.das92@example.com,Kolkata,West Bengal,2025-07-15
+93,Joseph,Mehta,joseph.mehta93@example.com,Nagpur,Maharashtra,2024-01-22
+94,Arjun,Nair,arjun.nair94@example.com,Pune,Maharashtra,2026-03-29
+95,Priya,Fernandes,priya.fernandes95@example.com,Mumbai,Maharashtra,2025-06-23
+96,Sneha,Das,sneha.das96@example.com,Nagpur,Maharashtra,2025-03-20
+97,Isha,Mehta,isha.mehta97@example.com,Delhi,Delhi,2026-04-25
+98,Isha,Verma,isha.verma98@example.com,Delhi,Delhi,2024-01-29
+99,Vivaan,Verma,vivaan.verma99@example.com,Bengaluru,Karnataka,2024-08-05
+100,Vivaan,Patil,vivaan.patil100@example.com,Bengaluru,Karnataka,2025-05-28
+101,Lakshmi,Nair,lakshmi.nair101@example.com,Delhi,Delhi,2026-02-21
+102,Amit,Joshi,amit.joshi102@example.com,Hyderabad,Telangana,2024-09-22
+103,Ishaan,Das,ishaan.das103@example.com,Kolkata,West Bengal,2025-03-05
+104,Lakshmi,Gupta,lakshmi.gupta104@example.com,Nagpur,Maharashtra,2024-03-03
+105,Lakshmi,Singh,lakshmi.singh105@example.com,Hyderabad,Telangana,2025-04-14
+106,Amit,Das,amit.das106@example.com,Kolkata,West Bengal,2025-03-06
+107,Pooja,Sharma,pooja.sharma107@example.com,Kolkata,West Bengal,2024-05-13
+108,Joseph,Verma,joseph.verma108@example.com,Kolkata,West Bengal,2024-06-04
+109,Ishaan,Verma,ishaan.verma109@example.com,Kolkata,West Bengal,2025-06-06
+110,Meera,Patil,meera.patil110@example.com,Pune,Maharashtra,2026-06-12
+111,Rahul,Sharma,rahul.sharma111@example.com,Ahmedabad,Gujarat,2026-03-06
+112,Kavya,Iyer,kavya.iyer112@example.com,Nagpur,Maharashtra,2025-09-15
+113,Isha,Iyer,isha.iyer113@example.com,Pune,Maharashtra,2026-03-05
+114,Kabir,Reddy,kabir.reddy114@example.com,Nagpur,Maharashtra,2024-06-25
+115,Aarav,Nair,aarav.nair115@example.com,Nagpur,Maharashtra,2025-04-29
+116,Sneha,Khan,sneha.khan116@example.com,Mumbai,Maharashtra,2025-07-23
+117,Kabir,Khan,kabir.khan117@example.com,Pune,Maharashtra,2024-11-29
+118,Arjun,Patil,arjun.patil118@example.com,Kolkata,West Bengal,2025-06-27
+119,Diya,Verma,diya.verma119@example.com,Kolkata,West Bengal,2025-05-09
+120,Lakshmi,Iyer,lakshmi.iyer120@example.com,Mumbai,Maharashtra,2025-07-27

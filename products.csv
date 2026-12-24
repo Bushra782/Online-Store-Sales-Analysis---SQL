@@ -1,0 +1,28 @@
+product_id,product_name,category_id,price,stock_quantity
+1,Wireless Mouse,1,699,146
+2,Bluetooth Speaker,1,1499,132
+3,Power Bank,1,1199,139
+4,Headphones,1,2499,73
+5,Smart Watch,1,3999,188
+6,Keyboard,1,999,143
+7,Cotton T-Shirt,2,499,76
+8,Jeans,2,1299,153
+9,Kurta,2,899,61
+10,Hoodie,2,1499,124
+11,Sneakers,2,2199,45
+12,SQL Basics,3,450,116
+13,Mystery Novel,3,299,41
+14,Cook Book,3,550,110
+15,Science Encyclopedia,3,899,123
+16,Pressure Cooker,4,1899,90
+17,Mixer Grinder,4,3299,28
+18,Water Bottle,4,349,181
+19,Bedsheet Set,4,999,71
+20,Table Lamp,4,799,119
+21,Cricket Bat,5,1799,28
+22,Football,5,699,64
+23,Yoga Mat,5,599,181
+24,Badminton Racket,5,1099,87
+25,Building Blocks,6,899,41
+26,Puzzle Set,6,399,49
+27,Remote Car,6,1599,193
